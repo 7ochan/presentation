@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Presenter notes | NyayaSetu</title>
+  <link rel="icon" type="image/svg+xml" href="assets/bridge.svg">
+  <link rel="stylesheet" href="presenter.css">
+  <script type="module" src="presenter.js"></script>
+</head>
+<body>
+  <header>
+    <p id="where">Connecting to the slides</p>
+    <div class="timer">
+      <p><span id="time" role="timer">00:00</span> <span id="target"></span></p>
+      <button type="button" id="toggle">Start</button>
+      <button type="button" id="reset">Reset</button>
+    </div>
+  </header>
+  <main>
+    <section aria-label="Notes">
+      <div id="notes"></div>
+    </section>
+    <aside>
+      <p>Now</p>
+      <div class="frame"><iframe id="now" title="Current slide" tabindex="-1"></iframe></div>
+      <p id="next-label">Next</p>
+      <div class="frame"><iframe id="next" title="Next slide" tabindex="-1"></iframe></div>
+      <div class="controls"><button type="button" id="back">Back</button><button type="button" id="forward">Next</button></div>
+    </aside>
+  </main>
+</body>
+</html>

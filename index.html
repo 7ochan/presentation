@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NyayaSetu: Community Project</title>
+  <link rel="icon" type="image/svg+xml" href="assets/bridge.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="deck.js"></script>
+</head>
+<body>
+<svg hidden>
+  <symbol id="bridge" viewBox="0 0 32 24"><path d="M1 4h30M6 4v18M26 4v18M6 22a10 10 0 0 1 20 0" fill="none" stroke="currentColor" stroke-width="2.6"/></symbol>
+  <symbol id="arrow" viewBox="0 0 80 40"><path d="M2 20h70M56 5l17 15-17 15" fill="none" stroke="currentColor" stroke-width="5"/></symbol>
+</svg>
+
+<main id="deck">
+
+  <section class="slide" aria-label="Title"><div class="canvas dark title">
+    <div class="title-main">
+      <svg class="title-mark" aria-hidden="true"><use href="#bridge"/></svg>
+      <h1>Legal Aid &amp; Rights Awareness Portal</h1>
+      <p class="title-name">NyayaSetu</p>
+    </div>
+    <div class="title-foot">
+      <div>
+        <p class="label">Presented by</p>
+        <p class="strong">Prakul K</p>
+        <p>1MP25AD039</p>
+      </div>
+      <div>
+        <p class="label">Guide</p>
+        <p class="strong">Dr. Parvathi C</p>
+        <p>Professor &amp; Head, Dept. of AI&amp;DS</p>
+      </div>
+      <div>
+        <p class="label">Community Project</p>
+        <p class="strong">III Semester</p>
+        <p>2026-27</p>
+      </div>
+    </div>
+    <div class="title-college">
+      <div id="logos" hidden></div>
+      <p><strong>BGS College of Engineering and Technology, Bengaluru</strong><br>Affiliated to VTU</p>
+    </div>
+  </div></section>
+
+  <section class="slide" aria-label="Problem and objectives"><div class="canvas">
+    <h2>People have rights, but do not know where to go</h2>
+    <div class="gap">
+      <div class="bank"><p class="big">Citizen</p><p>with a legal problem</p></div>
+      <div class="missing"><span></span><p>Where do I go?</p><span></span></div>
+      <div class="bank"><p class="big">Free legal aid</p><p>already exists in law</p></div>
+    </div>
+    <h3>My objectives</h3>
+    <ol class="objectives">
+      <li>Make legal aid contacts easy to find</li>
+      <li>Explain rights in simple English</li>
+      <li>Show how a help request is recorded</li>
+    </ol>
+  </div></section>
+
+  <section class="slide" aria-label="Existing services and the gap"><div class="canvas">
+    <h2>Good services exist, but they are separate</h2>
+    <table class="services">
+      <thead><tr><th scope="col">Service</th><th scope="col">What it offers</th><th scope="col">Run by</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">NALSA</th><td>Free legal aid and the 15100 helpline</td><td>National authority</td></tr>
+        <tr><th scope="row">Tele-Law</th><td>Legal advice from a lawyer, remotely</td><td>Government</td></tr>
+        <tr><th scope="row">Nyaaya</th><td>Laws explained in simple language</td><td>Independent group</td></tr>
+        <tr><th scope="row">Nyaya Setu</th><td>AI legal chatbot on WhatsApp</td><td>Government</td></tr>
+      </tbody>
+    </table>
+    <p class="takeaway"><strong>My focus:</strong> contacts, rights and a request form in one simple website.</p>
+    <p class="callout"><strong>My NyayaSetu is a separate student project.</strong> It is not official and not linked to the Government’s Nyaya Setu.</p>
+  </div></section>
+
+  <section class="slide" aria-label="My solution"><div class="canvas">
+    <h2>One website, three ways to get help</h2>
+    <div class="flow">
+      <div class="node start"><p class="big">Citizen</p><p>opens NyayaSetu</p></div>
+      <svg class="branches" viewBox="0 0 150 660" aria-hidden="true"><path d="M0 330h70M70 110v440M70 110h75M70 330h75M70 550h75" fill="none" stroke="currentColor" stroke-width="5"/></svg>
+      <div class="rows">
+        <div class="row"><div class="node"><p class="big">Directory</p><p>search by problem and place</p></div><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg><div class="node result"><p>Call or visit a legal aid office</p></div></div>
+        <div class="row"><div class="node"><p class="big">Rights guides</p><p>read the law in simple words</p></div><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg><div class="node result"><p>Know the next step</p></div></div>
+        <div class="row"><div class="node"><p class="big">Request form</p><p>describe the problem</p></div><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg><div class="node result demo"><p>Get a reference number <small>(saved in this prototype only)</small></p></div></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="slide" aria-label="Architecture and technology"><div class="canvas">
+    <h2>Three layers, each with one job</h2>
+    <div class="layers">
+      <div class="layer"><p class="label">What the user sees</p><p class="tech">React</p><p>Page parts can be reused</p></div>
+      <div class="link"><p>asks</p><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg><svg class="arrow back" aria-hidden="true"><use href="#arrow"/></svg><p>JSON</p></div>
+      <div class="layer"><p class="label">Rules and login</p><p class="tech">Express API</p><p>Small and simple to build</p></div>
+      <div class="link"><p>SQL</p><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg><svg class="arrow back" aria-hidden="true"><use href="#arrow"/></svg><p>rows</p></div>
+      <div class="layer"><p class="label">Stored data</p><p class="tech">SQLite</p><p>One file, no database server</p></div>
+    </div>
+    <dl class="support">
+      <div><dt>TypeScript</dt><dd>finds mistakes early</dd></div>
+      <div><dt>Zod</dt><dd>checks every input</dd></div>
+    </dl>
+  </div></section>
+
+  <section class="slide" aria-label="Main features"><div class="canvas">
+    <h2>What works today</h2>
+    <div class="features">
+      <figure class="wide"><img src="assets/screenshots/directory-search.png" width="1440" height="900" alt="Directory search for salary in Karnataka, showing 6 services and a verified contact"><figcaption>Search verified legal aid contacts</figcaption></figure>
+      <div>
+        <figure><img src="assets/screenshots/rights-guide.png" width="1440" height="900" alt="Rights during Police Interaction guide"><figcaption>Read rights guides</figcaption></figure>
+        <figure><img src="assets/screenshots/admin-dashboard.png" width="1440" height="900" alt="Admin dashboard with totals and made-up sample requests"><figcaption>Manage data as admin</figcaption></figure>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="slide" aria-label="Live demo"><div class="canvas">
+    <h2>Live demo</h2>
+    <div class="demo-layout">
+      <div>
+        <ol class="demo-steps">
+          <li>Search “salary” in Karnataka</li>
+          <li>Open a rights guide</li>
+          <li>Send a made-up request</li>
+          <li>See it in the dashboard</li>
+        </ol>
+        <a class="button" href="http://localhost:5173" target="_blank" rel="noopener">Open the live website</a>
+        <p id="site-status" role="status"></p>
+      </div>
+      <div>
+        <p class="label">Screenshots, if the site is not running</p>
+        <div class="thumbs" id="thumbs">
+          <button type="button" data-caption="Homepage"><img src="assets/screenshots/home.png" alt="Homepage"></button>
+          <button type="button" data-caption="Directory search results"><img src="assets/screenshots/directory-search.png" alt="Directory search results"></button>
+          <button type="button" data-caption="List of rights guides"><img src="assets/screenshots/rights-list.png" alt="List of rights guides"></button>
+          <button type="button" data-caption="One rights guide"><img src="assets/screenshots/rights-guide.png" alt="One rights guide"></button>
+          <button type="button" data-caption="Request form with made-up details"><img src="assets/screenshots/request-form.png" alt="Request form with made-up details"></button>
+          <button type="button" data-caption="Request reference number"><img src="assets/screenshots/request-reference.png" alt="Request reference number"></button>
+          <button type="button" data-caption="Admin dashboard with made-up requests"><img src="assets/screenshots/admin-dashboard.png" alt="Admin dashboard with made-up requests"></button>
+          <button type="button" data-caption="Homepage on a mobile phone"><img src="assets/screenshots/home-mobile.png" alt="Homepage on a mobile phone"></button>
+        </div>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="slide" aria-label="Testing and results"><div class="canvas">
+    <h2>All 11 API tests passed</h2>
+    <div class="results">
+      <div class="score"><p class="number">11<span>/11</span></p><p>automated API tests passed</p></div>
+      <div class="records">
+        <p><strong class="number">77</strong> directory records</p>
+        <svg viewBox="0 0 770 70" role="img" aria-label="69 verified records and 8 demo records"><rect class="bar-verified" width="686" height="70"/><rect class="bar-demo" x="694" width="76" height="70"/></svg>
+        <div class="legend"><p><strong>69</strong> verified on official pages</p><p><strong>8</strong> demo</p></div>
+      </div>
+    </div>
+    <div class="counts">
+      <p><strong class="number">10</strong> rights guides</p>
+      <p><strong class="number">6</strong> national helplines</p>
+    </div>
+  </div></section>
+
+  <section class="slide" aria-label="Limitations and future scope"><div class="canvas">
+    <h2>What is missing, and what comes next</h2>
+    <div class="future">
+      <div class="col">
+        <h3>Today</h3>
+        <p>English only</p>
+        <p>Not deployed online</p>
+        <p>Not reviewed by a lawyer</p>
+      </div>
+      <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg>
+      <div class="col next">
+        <h3>Next</h3>
+        <p>Regional languages</p>
+        <p>Request tracking</p>
+        <p>More districts</p>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="slide" aria-label="Conclusion"><div class="canvas dark end">
+    <svg class="end-bridge" viewBox="0 0 1680 330" aria-hidden="true">
+      <path d="M0 40h1680M330 40v290M1350 40v290M330 330a510 270 0 0 1 1020 0" fill="none" stroke="currentColor" stroke-width="16"/>
+    </svg>
+    <div class="end-banks"><p>Citizen</p><p>Free legal aid</p></div>
+    <h2>A simple bridge to legal help</h2>
+    <p class="thanks">Thank you. Any questions?</p>
+    <p class="disclaimer">Student project for awareness. Not legal advice, and not a government website.</p>
+  </div></section>
+
+</main>
+
+<div id="shot" role="dialog" aria-modal="true" aria-label="Screenshot" hidden>
+  <img alt="">
+  <p></p>
+</div>
+<div id="progress" aria-hidden="true"><span></span></div>
+</body>
+</html>

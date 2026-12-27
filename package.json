@@ -1,0 +1,8 @@
+{
+  "name": "nyayasetu-presentation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Browser slides for the NyayaSetu community project. No packages to install.",
+  "scripts": { "start": "node server.js" }
+}
